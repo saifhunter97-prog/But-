@@ -1,0 +1,5 @@
+{
+  "name": "DreamStream Veo",
+  "description": "A high-end video generation studio powered by Google's Veo 3.1 model, allowing users to create cinematic videos with various artistic styles and aspect ratios.",
+  "requestFramePermissions": []
+}
